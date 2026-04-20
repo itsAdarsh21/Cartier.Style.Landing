@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartier Style Landing Page</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
+    rel="stylesheet">
+  <style>
+    /* Global Reset */
+    @font-face {
+      font-family: a;
+      src: url(font/AMORIA.otf);
+
+    }
+
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      font-family: a;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    header .logo {
+      font-family: a;
+      font-size: 1.5rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 30px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 8.2rem;
+      font-family: a;
+      letter-spacing: 4px;
+      line-height: 9rem;
+      font-weight: 400;
+    }
+
+    .hero h1 span {
+      font-style: italic;
+      border: 1px solid #fff;
+      border-radius: 50%;
+      padding: 5px 15px;
+      margin: 0 10px;
+      display: inline-block;
+    }
+
+    .hero img {
+      width: 100%;
+      max-height: 500px;
+      object-fit: cover;
+      margin-top: 30px;
+    }
+
+    .hero .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 28px;
+      border: 1px solid #fff;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+    }
+
+    .hero .btn:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    /* Marquee Section */
+    .marquee-section {
+      margin: 60px 0;
+      overflow: hidden;
+    }
+
+    .marquee {
+      display: flex;
+      white-space: nowrap;
+      font-size: 7rem;
+      font-weight: bold;
+      font-family: a;
+      letter-spacing: 3px;
+    }
+
+    .marquee span {
+      display: inline-flex;
+      align-items: center;
+      gap: 1rem; /* space between text and image */
+      padding: 0 4rem;
+      line-height: 1;
+    }
+
+    .marquee span img {
+      height: 0.9em; /* keep image roughly the same height as text */
+      width: auto;
+      vertical-align: middle;
+      object-fit: contain;
+      display: block;
+    }
+
+    .marquee.left {
+      animation: marquee-left 22s linear infinite;
+    }
+
+    .marquee.right {
+      animation: marquee-right 22s linear infinite;
+    }
+
+    @keyframes marquee-left {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+
+    @keyframes marquee-right {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(100%);
+      }
+    }
+
+    /* Model Showcase */
+    .showcase {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .showcase h2 {
+      font-size: 3rem;
+      font-family: a;
+      margin-left: 150PX;
+    }
+      .showcase h1 {
+      font-size: 6.2rem;
+      font-family: a;
+      margin-left: 250PX;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      padding: 0 40px;
+    }
+
+    .grid-item1 {
+      text-align: left;
+    }
+
+    .grid-item1 img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .grid-item1 p {
+      font-size: 0.9rem;
+      margin-top: 10px;
+      opacity: 0.8;
+    }
+
+    .grid-item1 a {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 0.8rem;
+      border-bottom: 1px solid #fff;
+    }
+
+    .grid-item2 {
+      margin-top: 300px;
+      text-align: center;
+    }
+
+    .grid-item2 img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .grid-item2 p {
+      font-size: 0.9rem;
+      margin-top: 10px;
+      opacity: 0.8;
+    }
+
+    .grid-item2 a {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 0.8rem;
+      border-bottom: 1px solid #fff;
+    }
+
+     .grid-item3 {
+      margin-top: 600px;
+      text-align: center;
+    }
+
+    .grid-item3 img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .grid-item3 p {
+      font-size: 0.9rem;
+      margin-top: 10px;
+      opacity: 0.8;
+    }
+
+    .grid-item3 a {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 0.8rem;
+      border-bottom: 1px solid #fff;
+    }
+    .circle {
+      width: min(400px, 70vw);
+      aspect-ratio: 2 / 2; /* keep perfect circle responsively */
+      border-radius: 50%;
+      background-color: #ffffff00;
+      border: 1px solid #777; /* subtle ring */
+      color: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: clamp(2rem, 10vw, 6rem);
+      font-weight: 600;
+      margin: 80px 0; /* center horizontally with spacing */
+      cursor: pointer;
+      user-select: none;
+      -webkit-text-stroke: 1px #777; /* stroke the glyph */
+      transition: box-shadow 0.3s ease;
+    }
+
+    .circle:hover {
+      animation: circle-bounce 0.9s ease-in-out infinite;
+      color: #000;
+    }
+
+    @keyframes circle-bounce {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-8px) scale(1.05); }
+    }
+
+    /* Contact */
+    .contact {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 11.5rem;
+      font-family: a;
+      margin-bottom: 30px;
+    }
+
+    .contact input[type="email"] {
+      padding: 12px;
+      border: 1px solid #fff;
+      background: transparent;
+      color: #fff;
+      border-radius: 30px;
+      width: 250px;
+      text-align: center;
+      margin-right: 10px;
+    }
+
+    .contact button {
+      padding: 12px 20px;
+      border: none;
+      background: #fff;
+      color: #000;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      font-size: 0.8rem;
+      text-align: center;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <a href="#">About</a>
+      <a href="#">Theory</a>
+    </nav>
+    <div class="logo">Cartier</div>
+    <nav>
+      <a href="#">Collection</a>
+      <a href="#">Planning</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>SYMBOL <span>of</span> BEAUTY</h1>
+    <img src="image/hero.jpg" alt="Hero Model">
+    <br>
+    <a href="#" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Marquee -->
+  <section class="marquee-section">
+    <div class="marquee left">
+      <span>CHOOSE <img src="image/14e46bb0b2ff5c2c96398015ee6c906e.jpg" alt=""> YOUR</span>
+      <span>CHOOSE <img src="image/14e46bb0b2ff5c2c96398015ee6c906e.jpg" alt=""> YOUR</span>
+      <span>CHOOSE <img src="image/14e46bb0b2ff5c2c96398015ee6c906e.jpg" alt=""> YOUR</span>
+    </div>
+    <div class="marquee right">
+      <span>FASHION STYLE →</span>
+      <span>FASHION STYLE →</span>
+      <span>FASHION STYLE →</span>
+    </div>
+
+
+  </section>
+
+  <!-- Showcase -->
+  <section class="showcase">
+    <h2>READY TO </h2>
+    <h1>BE A MODEL</h1>
+    <div class="grid">
+      <div class="grid-item1">
+        <img src="image/1.jpg" alt="Model 2">
+        <p>Luxury bracelets crafted with timeless elegance.</p>
+        <a href="#">See More</a>
+      </div>
+      <div class="grid-item2">
+        <img src="image/2.jpg" alt="Model 3">
+        <p>Bold watches redefining fashion statements.</p>
+        <a href="#">See More</a>
+      </div>
+      <div class="grid-item3">
+        <img src="image/3.jpg" alt="Model 4">
+        <p>Handcrafted accessories for every occasion.</p>
+        <a href="#">See More</a>
+      </div>
+    </div> 
+    <div class="circle">↓</div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <h2>{CONTACT US}</h2>
+    <form>
+      <input type="email" placeholder="Enter your email">
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Cartier. All Rights Reserved.
+  </footer>
+
+</body>
+
+</html>
